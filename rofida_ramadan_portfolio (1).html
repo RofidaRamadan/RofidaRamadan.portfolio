@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rofida Ramadan Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#ecfeff',
+                            100: '#cffafe',
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                            600: '#0891b2',
+                            900: '#164e63',
+                        },
+                        accent: {
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-effect {
+            box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.25);
+        }
+        .glow-effect-green {
+            box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.25);
+        }
+        .bg-grid-pattern {
+            background-size: 30px 30px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-slate-950 bg-grid-pattern">
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#hero" class="flex items-center space-x-3 group">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-brand-500 to-accent-400 flex items-center justify-center font-bold text-slate-950 text-lg shadow-lg group-hover:scale-105 transition-transform">
+                        RR
+                    </div>
+                    <span class="font-bold text-lg tracking-tight text-slate-100 group-hover:text-brand-400 transition-colors">
+                        Rofida Ramadan <span class="text-brand-400">Portfolio</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                    <a href="#about" class="text-slate-300 hover:text-brand-400 transition-colors">About</a>
+                    <a href="#skills" class="text-slate-300 hover:text-brand-400 transition-colors">Skills</a>
+                    <a href="#projects" class="text-slate-300 hover:text-brand-400 transition-colors">Projects</a>
+                    <a href="#experience" class="text-slate-300 hover:text-brand-400 transition-colors">Experience</a>
+                    <a href="#services" class="text-slate-300 hover:text-brand-400 transition-colors">Services</a>
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-brand-500 hover:bg-brand-600 text-slate-950 font-semibold transition-all shadow-md shadow-brand-500/20">
+                        Contact Me
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden text-slate-400 hover:text-white p-2" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-b border-slate-800 bg-slate-900/95 px-4 pt-2 pb-4 space-y-3">
+            <a href="#about" class="block text-slate-300 hover:text-brand-400 py-1">About</a>
+            <a href="#skills" class="block text-slate-300 hover:text-brand-400 py-1">Skills</a>
+            <a href="#projects" class="block text-slate-300 hover:text-brand-400 py-1">Projects</a>
+            <a href="#experience" class="block text-slate-300 hover:text-brand-400 py-1">Experience</a>
+            <a href="#services" class="block text-slate-300 hover:text-brand-400 py-1">Services</a>
+            <a href="#contact" class="block text-center py-2 rounded-lg bg-brand-500 text-slate-950 font-semibold mt-2">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: Intro / Hero Section -->
+    <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-slate-900 border border-brand-500/30 text-brand-400 text-xs sm:text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-accent-400 animate-pulse"></span>
+                        <span>Available for Full-time & Contract Data Engineering Roles</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
+                        Rofida Ramadan Mohamed
+                        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-cyan-300 to-accent-400 text-2xl sm:text-3xl lg:text-4xl mt-2 font-semibold">
+                            Junior Data Engineer
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed mx-auto lg:mx-0">
+                        I build reliable, low-latency ETL/ELT data pipelines, real-time streaming solutions, and data warehouse models using <span class="text-brand-400 font-semibold">Python</span>, <span class="text-brand-400 font-semibold">SQL</span>, <span class="text-brand-400 font-semibold">Apache Spark</span>, and <span class="text-brand-400 font-semibold">Kafka</span>.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#projects" class="px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-slate-950 font-bold transition-all transform hover:-translate-y-0.5 shadow-lg shadow-brand-500/25 flex items-center space-x-2">
+                            <span>View My Projects</span>
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        <a href="#contact" class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold transition-all hover:border-brand-500/50 flex items-center space-x-2">
+                            <i class="fa-regular fa-envelope text-brand-400"></i>
+                            <span>Contact Me</span>
+                        </a>
+                        <a href="https://github.com/RofidaRamadan" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition-all hover:text-white hover:border-brand-500/50" title="GitHub Profile">
+                            <i class="fa-brands fa-github text-xl"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rofidaramadanfathelbab" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition-all hover:text-white hover:border-brand-500/50" title="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+
+                    <!-- Key stats bar -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-bold text-brand-400">1M+</p>
+                            <p class="text-xs text-slate-400">Records Streamed</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-accent-400">&lt;5s</p>
+                            <p class="text-xs text-slate-400">Streaming Latency</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-brand-400">2026</p>
+                            <p class="text-xs text-slate-400">Zewail City CS & AI Graduate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Profile Visual -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm">
+                        <!-- Background Glow Decorative elements -->
+                        <div class="absolute -top-4 -left-4 w-72 h-72 bg-brand-500/20 rounded-full blur-3xl pointer-events-none"></div>
+                        <div class="absolute -bottom-4 -right-4 w-72 h-72 bg-accent-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                        <!-- Card representation -->
+                        <div class="relative rounded-2xl bg-slate-900/90 border border-slate-800 p-6 backdrop-blur-xl shadow-2xl glow-effect">
+                            <div class="flex items-center space-x-4 mb-6">
+                                <div class="relative">
+                                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-tr from-brand-600 via-cyan-500 to-accent-400 p-1 flex items-center justify-center">
+                                        <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center">
+                                            <i class="fa-solid fa-user-gear text-3xl text-brand-400"></i>
+                                        </div>
+                                    </div>
+                                    <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-accent-400 border-2 border-slate-900"></span>
+                                </div>
+                                <div>
+                                    <h2 class="text-lg font-bold text-white">Rofida Ramadan</h2>
+                                    <p class="text-xs text-brand-400 font-mono">Cairo, Egypt</p>
+                                    <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-graduation-cap text-accent-400 mr-1"></i> B.Sc. Computational Science & AI</p>
+                                </div>
+                            </div>
+
+                            <!-- Live Data Pipeline Graphic Demo -->
+                            <div class="bg-slate-950 rounded-xl p-4 border border-slate-800 font-mono text-xs space-y-2">
+                                <div class="flex justify-between text-slate-400 border-b border-slate-800/80 pb-2">
+                                    <span>Pipeline Status</span>
+                                    <span class="text-accent-400 flex items-center gap-1"><i class="fa-solid fa-circle text-[8px] animate-ping"></i> RUNNING</span>
+                                </div>
+                                <div class="space-y-1 pt-1">
+                                    <div class="text-slate-300"><span class="text-brand-400">INGESTION:</span> Kafka Consumer [2 Partitions]</div>
+                                    <div class="text-slate-300"><span class="text-accent-400">PROCESSING:</span> Spark Structured Streaming</div>
+                                    <div class="text-slate-300"><span class="text-cyan-300">STORAGE:</span> Star Schema DB / Cloud Data Lake</div>
+                                    <div class="text-slate-300"><span class="text-purple-400">ANALYTICS:</span> Real-Time Streamlit Dashboard</div>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 pt-4 border-t border-slate-800 flex justify-between items-center text-xs text-slate-400">
+                                <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-brand-400"></i> Egyptian Syndicate Member</span>
+                                <a href="mailto:rofidaramadanfathelbab@gmail.com" class="text-brand-400 hover:underline">Direct Email &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: About Me -->
+    <section id="about" class="py-16 bg-slate-900/50 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-2">Section 02</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white">About Me</h3>
+                <div class="w-12 h-1 bg-brand-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Who am I -->
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 border border-brand-500/20 text-brand-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">Who Am I?</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        I am a recent graduate in Computational Science and Artificial Intelligence from Zewail City University of Science and Technology (2026), with hands-on experience building scalable ETL/ELT pipelines and data solutions.
+                    </p>
+                </div>
+
+                <!-- What I Specialize In -->
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-accent-500/10 border border-accent-500/20 text-accent-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">What I Specialize In</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        I specialize in streaming data architectures (Kafka, Spark Structured Streaming), data warehousing models (Star/Snowflake schemas), query optimization, and containerized cloud deployments (AWS, Azure, Docker).
+                    </p>
+                </div>
+
+                <!-- Engineering Approach -->
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">Engineering Approach</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Combining a background in CS & AI with practical DataOps, I design systems with an emphasis on fault tolerance, sub-second latency, clean schemas, and automated MLOps pipelines.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Skills -->
+    <section id="skills" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-2">Section 03</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white">Technical Toolkit & Core Skills</h3>
+                <p class="text-slate-400 text-sm mt-3">Curated technical stack aligned with scalable data platform engineering.</p>
+                <div class="w-12 h-1 bg-brand-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <!-- Top 5 Highlighted Strongest Skills -->
+            <div class="mb-12">
+                <h4 class="text-sm font-semibold uppercase tracking-wider text-brand-400 text-center mb-6">
+                    <i class="fa-solid fa-star text-amber-400 mr-2"></i>My 5 Strongest Core Competencies
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="p-4 rounded-xl bg-gradient-to-b from-slate-900 to-slate-950 border border-brand-500/30 text-center">
+                        <i class="fa-solid fa-bolt text-brand-400 text-2xl mb-2"></i>
+                        <p class="font-semibold text-sm text-white">Batch & Real-Time Pipelines</p>
+                        <p class="text-xs text-slate-400 mt-1">Kafka, Spark, Airflow</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-gradient-to-b from-slate-900 to-slate-950 border border-brand-500/30 text-center">
+                        <i class="fa-solid fa-database text-brand-400 text-2xl mb-2"></i>
+                        <p class="font-semibold text-sm text-white">Data Warehousing</p>
+                        <p class="text-xs text-slate-400 mt-1">Star/Snowflake Schemas, SQL</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-gradient-to-b from-slate-900 to-slate-950 border border-brand-500/30 text-center">
+                        <i class="fa-solid fa-cloud text-brand-400 text-2xl mb-2"></i>
+                        <p class="font-semibold text-sm text-white">Cloud & DevOps</p>
+                        <p class="text-xs text-slate-400 mt-1">Docker, AWS, Azure, CI/CD</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-gradient-to-b from-slate-900 to-slate-950 border border-brand-500/30 text-center">
+                        <i class="fa-brands fa-python text-brand-400 text-2xl mb-2"></i>
+                        <p class="font-semibold text-sm text-white">Python Data Wrangling</p>
+                        <p class="text-xs text-slate-400 mt-1">Pandas, NumPy, PySpark</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-gradient-to-b from-slate-900 to-slate-950 border border-brand-500/30 text-center">
+                        <i class="fa-solid fa-gears text-brand-400 text-2xl mb-2"></i>
+                        <p class="font-semibold text-sm text-white">MLOps & Model Deployment</p>
+                        <p class="text-xs text-slate-400 mt-1">HuggingFace, MLflow, DVC</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categorized Skills Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Data Pipelines & Streaming -->
+                <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-base font-bold text-white mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-stream text-brand-400"></i>
+                        <span>Pipelines & Streaming</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Apache Kafka</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Apache Spark</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Spark Structured Streaming</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Apache Airflow</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Hadoop / HDFS</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">MapReduce</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">ETL/ELT Architecture</span>
+                    </div>
+                </div>
+
+                <!-- Programming & Querying -->
+                <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-base font-bold text-white mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-code text-accent-400"></i>
+                        <span>Programming & Querying</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Python</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">SQL (Complex Queries)</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">C++</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">PySpark / SparkSQL</span>
+                    </div>
+                </div>
+
+                <!-- Databases & Schema Design -->
+                <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-base font-bold text-white mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-table text-cyan-300"></i>
+                        <span>Databases & Modeling</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">SQL Server</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">MySQL</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">SQLite</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">MongoDB</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Star Schema</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Snowflake Schema</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Normalization</span>
+                    </div>
+                </div>
+
+                <!-- Cloud, Container & MLOps -->
+                <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-base font-bold text-white mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-server text-purple-400"></i>
+                        <span>Cloud & Infrastructure</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">AWS</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Azure</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Docker</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Kubernetes (Minikube)</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Kubeflow</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">GitHub Actions</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">DVC / MLflow</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">HuggingFace Spaces</span>
+                    </div>
+                </div>
+
+                <!-- Analytics & ML -->
+                <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-base font-bold text-white mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-chart-line text-amber-400"></i>
+                        <span>Data Processing & ML</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Pandas</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">NumPy</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">OpenCV</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Spark MLlib</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Collaborative Filtering (ALS)</span>
+                    </div>
+                </div>
+
+                <!-- Visualization & Tools -->
+                <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800">
+                    <h4 class="text-base font-bold text-white mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-chart-pie text-emerald-400"></i>
+                        <span>Visualization & Dashboarding</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Streamlit</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Tableau</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Plotly</span>
+                        <span class="px-3 py-1 bg-slate-800 border border-slate-700 rounded-lg text-xs text-slate-200">Matplotlib / Seaborn</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Projects / Portfolio -->
+    <section id="projects" class="py-20 bg-slate-900/50 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-2">Section 04</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white">Featured Projects & Systems</h3>
+                <p class="text-slate-400 text-sm mt-3">Concrete proof of system architecture, real-time streaming, and pipeline performance.</p>
+                <div class="w-12 h-1 bg-brand-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="space-y-12">
+
+                <!-- PROJECT 1 -->
+                <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden hover:border-brand-500/40 transition-all p-6 lg:p-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-3 py-1 rounded-full bg-brand-500/10 text-brand-400 border border-brand-500/20 text-xs font-semibold">Big Data Streaming</span>
+                                <span class="px-3 py-1 rounded-full bg-accent-500/10 text-accent-400 border border-accent-500/20 text-xs font-semibold">&lt;5s Latency</span>
+                            </div>
+
+                            <h4 class="text-2xl font-bold text-white">
+                                Real-Time Movie Recommendation & Analytics Pipeline
+                            </h4>
+
+                            <!-- Problem -> Solution Formula Breakdown -->
+                            <div class="space-y-3 text-sm text-slate-300">
+                                <div>
+                                    <span class="text-brand-400 font-semibold uppercase text-xs tracking-wider block">Problem:</span>
+                                    <p class="mt-0.5">High-volume movie rating feeds require real-time aggregation and personalized recommendations without inducing latency or dropping late-arriving events.</p>
+                                </div>
+                                <div>
+                                    <span class="text-brand-400 font-semibold uppercase text-xs tracking-wider block">Solution & What I Built:</span>
+                                    <p class="mt-0.5">Processed MovieLens dataset (1,002,209 records) combining batch collaborative filtering ML training with a real-time streaming ingestion pipeline.</p>
+                                </div>
+                                <div>
+                                    <span class="text-brand-400 font-semibold uppercase text-xs tracking-wider block">My Specific Contribution:</span>
+                                    <ul class="list-disc list-inside space-y-1 text-slate-300 mt-1">
+                                        <li>Built a Kafka producer/consumer with 2-partition topics and Spark Structured Streaming.</li>
+                                        <li>Implemented windowed analytics (30s window, 10s slide) with 1-hour watermarking to handle late data safely.</li>
+                                        <li>Trained an ALS collaborative-filtering model (Spark MLlib, RMSE = 0.87) to serve Top-5 recommendations at under 5s latency.</li>
+                                        <li>Delivered a real-time Streamlit dashboard with automated anomaly alerts for activity spikes.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Tools Used -->
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Apache Kafka</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Apache Spark</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Spark MLlib</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Streamlit</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Python</span>
+                            </div>
+                        </div>
+
+                        <!-- Visual Evidence (Diagram / Code Preview) -->
+                        <div class="lg:col-span-5 bg-slate-950 p-5 rounded-xl border border-slate-800 font-mono text-xs">
+                            <div class="text-slate-400 font-semibold pb-3 border-b border-slate-800 flex items-center justify-between">
+                                <span><i class="fa-solid fa-sitemap text-brand-400 mr-2"></i>System Architecture</span>
+                                <span class="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">Active</span>
+                            </div>
+                            <div class="py-4 space-y-3">
+                                <div class="bg-slate-900 p-2.5 rounded border border-slate-800 text-center">
+                                    <span class="text-slate-400 text-[10px] uppercase block">Data Source</span>
+                                    <span class="text-brand-400 font-bold">MovieLens (1,002,209 records)</span>
+                                </div>
+                                <div class="text-center text-slate-500"><i class="fa-solid fa-arrow-down"></i></div>
+                                <div class="bg-slate-900 p-2.5 rounded border border-slate-800 text-center">
+                                    <span class="text-slate-400 text-[10px] uppercase block">Ingestion Layer</span>
+                                    <span class="text-accent-400 font-bold">Kafka Producer (2 Partitions)</span>
+                                </div>
+                                <div class="text-center text-slate-500"><i class="fa-solid fa-arrow-down"></i></div>
+                                <div class="bg-slate-900 p-2.5 rounded border border-slate-800 text-center">
+                                    <span class="text-slate-400 text-[10px] uppercase block">Stream Processing</span>
+                                    <span class="text-cyan-300 font-bold">Spark Structured Streaming + ALS Model</span>
+                                </div>
+                                <div class="text-center text-slate-500"><i class="fa-solid fa-arrow-down"></i></div>
+                                <div class="bg-slate-900 p-2.5 rounded border border-slate-800 text-center">
+                                    <span class="text-slate-400 text-[10px] uppercase block">Visualization & Alerting</span>
+                                    <span class="text-purple-300 font-bold">Streamlit Dashboard (&lt;5s latency)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden hover:border-brand-500/40 transition-all p-6 lg:p-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-3 py-1 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/20 text-xs font-semibold">Graduation Project</span>
+                                <span class="px-3 py-1 rounded-full bg-brand-500/10 text-brand-400 border border-brand-500/20 text-xs font-semibold">MLOps & Docker</span>
+                            </div>
+
+                            <h4 class="text-2xl font-bold text-white">
+                                SehaTrack Pro — AI-Powered Clinical Support Platform
+                            </h4>
+
+                            <div class="space-y-3 text-sm text-slate-300">
+                                <div>
+                                    <span class="text-brand-400 font-semibold uppercase text-xs tracking-wider block">Problem:</span>
+                                    <p class="mt-0.5">Healthcare analytics systems face bottlenecks when combining complex relational database management with low-latency multimodal AI inference (vision & speech).</p>
+                                </div>
+                                <div>
+                                    <span class="text-brand-400 font-semibold uppercase text-xs tracking-wider block">Solution & What I Built:</span>
+                                    <p class="mt-0.5">Designed and deployed a normalized clinical platform feeding three production ML/DL models within a unified interface.</p>
+                                </div>
+                                <div>
+                                    <span class="text-brand-400 font-semibold uppercase text-xs tracking-wider block">My Specific Contribution:</span>
+                                    <ul class="list-disc list-inside space-y-1 text-slate-300 mt-1">
+                                        <li>Designed a normalized SQLite database schema for patient records, appointments, and medical histories.</li>
+                                        <li>Constructed preprocessing data pipelines for medical image and speech feeds into three production ML/DL models.</li>
+                                        <li>Containerized and deployed the full application to HuggingFace Spaces via Docker, resolving dependency and model weight loading constraints.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">SQLite</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Docker</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">HuggingFace Spaces</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Streamlit</span>
+                                <span class="px-2.5 py-1 rounded bg-slate-800 text-xs text-brand-300 font-mono">Python</span>
+                            </div>
+                        </div>
+
+                        <!-- Visual Evidence -->
+                        <div class="lg:col-span-5 bg-slate-950 p-5 rounded-xl border border-slate-800 text-xs">
+                            <div class="text-slate-400 font-semibold pb-3 border-b border-slate-800 flex items-center justify-between">
+                                <span><i class="fa-solid fa-database text-cyan-400 mr-2"></i>Database & Container Architecture</span>
+                            </div>
+                            <div class="mt-4 space-y-3 font-mono">
+                                <div class="bg-slate-900 p-3 rounded border border-slate-800">
+                                    <p class="text-brand-400 font-bold mb-1">Normalized Schema:</p>
+                                    <p class="text-slate-400 text-[11px]">Patients &bull; Appointments &bull; Diagnoses &bull; Clinical History</p>
+                                </div>
+                                <div class="bg-slate-900 p-3 rounded border border-slate-800">
+                                    <p class="text-purple-400 font-bold mb-1">Preprocessing Pipeline:</p>
+                                    <p class="text-slate-400 text-[11px]">Audio Speech Signal Cleanup &bull; Medical Image Augmentation</p>
+                                </div>
+                                <div class="bg-slate-900 p-3 rounded border border-slate-800">
+                                    <p class="text-accent-400 font-bold mb-1">Production Container:</p>
+                                    <p class="text-slate-400 text-[11px]">Docker Containerized Deployment on HuggingFace Spaces</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3 & 4 GRID -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Football Match Player Detection -->
+                    <div class="bg-slate-900 rounded-2xl border border-slate-800 p-6 flex flex-col justify-between hover:border-brand-500/40 transition-all">
+                        <div class="space-y-4">
+                            <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 text-xs font-semibold">Computer Vision Pipeline</span>
+                            <h4 class="text-xl font-bold text-white">Football Match Player Detection</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Engineered a video-to-dataset pipeline extracting frames from raw match footage using OpenCV. Applied RGB/HSV color segmentation to isolate players by team jersey color and partitioned frames into grid regions to detect and auto-label player presence.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-brand-300 font-mono">OpenCV</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-brand-300 font-mono">Python</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-brand-300 font-mono">Image Segmentation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GlowVibe Software Architecture -->
+                    <div class="bg-slate-900 rounded-2xl border border-slate-800 p-6 flex flex-col justify-between hover:border-brand-500/40 transition-all">
+                        <div class="space-y-4">
+                            <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-xs font-semibold">Software Design & NoSQL</span>
+                            <h4 class="text-xl font-bold text-white">GlowVibe — Beauty Clinic Platform</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Designed a NoSQL MongoDB schema across 5 collections (Users, Appointments, Services, Reviews, Products). Planned client-server REST architecture and implemented multi-layer automated testing (Jest, Postman, JMeter).
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-brand-300 font-mono">MongoDB</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-brand-300 font-mono">REST API</span>
+                                <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-brand-300 font-mono">JMeter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Experience -->
+    <section id="experience" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-2">Section 05</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white">Professional Experience</h3>
+                <p class="text-slate-400 text-sm mt-3">Action + Task + Result achievements in real-world environments.</p>
+                <div class="w-12 h-1 bg-brand-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="max-w-4xl mx-auto relative border-l-2 border-slate-800 pl-6 sm:pl-8 space-y-12">
+                
+                <!-- Role 1 -->
+                <div class="relative group">
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-slate-950 group-hover:scale-125 transition-transform"></div>
+                    <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/40 transition-all">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">DataOps Intern</h4>
+                                <p class="text-brand-400 text-sm font-medium">National Telecommunication Institution (NTI) — Smart Village</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-mono">July 2026 – Oct 2026</span>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+                            <li>Engineered scalable ETL/ELT pipelines using Python, SQL, Apache Spark, and Apache Airflow to automate batch processing.</li>
+                            <li>Designed data warehouse solutions with Star & Snowflake schemas to support analytics.</li>
+                            <li>Optimized complex SQL queries, improving data retrieval efficiency and execution speeds.</li>
+                            <li>Developed real-time ingestion pipelines using Apache Kafka and Spark Structured Streaming.</li>
+                            <li>Leveraged AWS/Azure cloud services and Docker to manage containerized modern data engineering infrastructure.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="relative group">
+                    <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-accent-400 border-4 border-slate-950 group-hover:scale-125 transition-transform"></div>
+                    <div class="bg-slate-900/80 p-6 rounded-2xl border border-slate-800 hover:border-accent-500/40 transition-all">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">Data Science Intern</h4>
+                                <p class="text-accent-400 text-sm font-medium">Digital Egypt Pioneers Program (DEPI) — Giza</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-mono">Nov 2024 – May 2025</span>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+                            <li>Developed end-to-end data processing pipelines using Python and Pandas for data cleaning, transformation, and EDA.</li>
+                            <li>Optimized processing workflows by writing robust transformation logic and resolving runtime pipeline errors.</li>
+                            <li>Automated model persistence and maintained reproducible development environments via dependency management.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 & 7: Education & Achievements -->
+    <section class="py-16 bg-slate-900/50 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- SECTION 6: Education & Certifications -->
+                <div class="space-y-6">
+                    <div>
+                        <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-1">Section 06</h2>
+                        <h3 class="text-2xl font-bold text-white">Education & Credentials</h3>
+                    </div>
+
+                    <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800">
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Bachelor's Degree in Computational Science & AI</h4>
+                                <p class="text-brand-400 text-sm mt-1">University of Science and Technology Zewail City, Egypt</p>
+                            </div>
+                            <span class="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded">2026</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-accent-500/10 text-accent-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-white">Professional Syndicate Member</h4>
+                            <p class="text-xs text-slate-400 mt-0.5">The Egyptian Syndicate of Scientific Professions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 7: Achievements & Leadership -->
+                <div class="space-y-6">
+                    <div>
+                        <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-1">Section 07</h2>
+                        <h3 class="text-2xl font-bold text-white">Achievements & Leadership</h3>
+                    </div>
+
+                    <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 space-y-3">
+                        <div class="flex items-center space-x-3 text-brand-400 font-bold">
+                            <i class="fa-solid fa-chalkboard-user text-xl"></i>
+                            <span>Instructor — Google Developer Student Clubs (GDSC)</span>
+                        </div>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Taught C++ programming fundamentals, memory management, and problem-solving concepts to university students at Zewail City.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-white">Proven Project Execution</h4>
+                            <p class="text-xs text-slate-400 mt-0.5">Engineered production-grade streaming pipeline processing 1M+ records with sub-5 second latency.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10: What I Can Do -->
+    <section id="services" class="py-20 bg-slate-900/50 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-semibold text-brand-400 uppercase tracking-widest mb-2">Section 10</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white">What I Can Do For Your Team</h3>
+                <p class="text-slate-400 text-sm mt-3">Concrete solutions I deliver for enterprise or contract data engineering projects.</p>
+                <div class="w-12 h-1 bg-brand-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition-all">
+                    <i class="fa-solid fa-gears text-3xl text-brand-400 mb-4"></i>
+                    <h4 class="text-lg font-bold text-white mb-2">Build Automation Pipelines</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Design and orchestrate automated Python/SQL batch and streaming ETL pipelines using Airflow, Spark, and Kafka.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition-all">
+                    <i class="fa-solid fa-cubes text-3xl text-accent-400 mb-4"></i>
+                    <h4 class="text-lg font-bold text-white mb-2">Data Warehouse Modeling</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Architect efficient Star and Snowflake schemas, Fact and Dimension tables, and clean relational database structures.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition-all">
+                    <i class="fa-solid fa-box-archive text-3xl text-cyan-300 mb-4"></i>
+                    <h4 class="text-lg font-bold text-white mb-2">Dockerize & Cloud Deploy</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Containerize modern data applications with Docker and deploy to AWS, Azure, or HuggingFace platforms seamlessly.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition-all">
+                    <i class="fa-solid fa-chart-column text-3xl text-purple-400 mb-4"></i>
+                    <h4 class="text-lg font-bold text-white mb-2">Real-Time Dashboards</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Create low-latency Streamlit, Tableau, and Plotly dashboards connected directly to streaming data feeds.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 11 & 12: Call to Action & Contact Section -->
+    <section id="contact" class="py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 rounded-3xl border border-slate-800 p-8 sm:p-12 shadow-2xl relative glow-effect">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-500/10 text-brand-400 text-xs font-semibold">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Primary Call To Action</span>
+                        </div>
+                        <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Let's Discuss Your Data Infrastructure</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Whether you need to build low-latency pipelines, set up real-time streaming, or model data warehouses, I am ready to bring reliable data engineering solutions to your team.
+                        </p>
+
+                        <!-- Direct Contact List -->
+                        <div class="space-y-4 pt-2">
+                            <a href="mailto:rofidaramadanfathelbab@gmail.com" class="flex items-center space-x-3 text-slate-200 hover:text-brand-400 transition-colors group">
+                                <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-brand-400 group-hover:bg-brand-500 group-hover:text-slate-950 transition-all">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <span class="text-sm font-medium">rofidaramadanfathelbab@gmail.com</span>
+                            </a>
+
+                            <a href="tel:+201129972446" class="flex items-center space-x-3 text-slate-200 hover:text-brand-400 transition-colors group">
+                                <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-brand-400 group-hover:bg-brand-500 group-hover:text-slate-950 transition-all">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <span class="text-sm font-medium">+20 1129972446</span>
+                            </a>
+
+                            <div class="flex items-center space-x-3 text-slate-200">
+                                <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-brand-400">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <span class="text-sm font-medium">Cairo, Egypt</span>
+                            </div>
+                        </div>
+
+                        <!-- Clickable External Profiles -->
+                        <div class="pt-4 flex items-center space-x-4">
+                            <a href="https://www.linkedin.com/in/rofidaramadanfathelbab" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 inline-flex items-center space-x-2 transition-all">
+                                <i class="fa-brands fa-linkedin text-lg text-brand-400"></i>
+                                <span>Connect on LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/RofidaRamadan" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 inline-flex items-center space-x-2 transition-all">
+                                <i class="fa-brands fa-github text-lg text-white"></i>
+                                <span>GitHub Repository</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-6 bg-slate-950/80 p-6 rounded-2xl border border-slate-800">
+                        <form id="contact-form" class="space-y-4" onsubmit="event.preventDefault(); showMessage();">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-300 mb-1">Your Name</label>
+                                <input type="text" required placeholder="John Doe" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-800 text-white text-sm focus:outline-none focus:border-brand-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-300 mb-1">Your Email</label>
+                                <input type="email" required placeholder="john@company.com" class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-800 text-white text-sm focus:outline-none focus:border-brand-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-300 mb-1">Message / Project Inquiry</label>
+                                <textarea rows="4" required placeholder="Hi Rofida, I'd like to discuss a data engineering opportunity..." class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-800 text-white text-sm focus:outline-none focus:border-brand-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-brand-500/20 flex items-center justify-center space-x-2">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <div id="form-message" class="hidden mt-4 p-3 rounded-lg bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs text-center">
+                            Thank you! Your message has been prepared. You can also reach out directly via email.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800/80 bg-slate-950 text-slate-400 text-xs text-center">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Rofida Ramadan Portfolio. Built for high-performance Data Engineering.</p>
+            <div class="flex space-x-4">
+                <a href="https://github.com/RofidaRamadan" target="_blank" rel="noopener noreferrer" class="hover:text-brand-400">GitHub</a>
+                <a href="https://www.linkedin.com/in/rofidaramadanfathelbab" target="_blank" rel="noopener noreferrer" class="hover:text-brand-400">LinkedIn</a>
+                <a href="mailto:rofidaramadanfathelbab@gmail.com" class="hover:text-brand-400">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form submission handler
+        function showMessage() {
+            const msg = document.getElementById('form-message');
+            msg.classList.remove('hidden');
+            setTimeout(() => {
+                msg.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
